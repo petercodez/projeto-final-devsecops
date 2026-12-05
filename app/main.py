@@ -95,3 +95,7 @@ def complete_task(task_id: int, service: TaskService = Depends(get_service)):
 def delete_task(task_id: int, service: TaskService = Depends(get_service)):
     service.delete(task_id)
     logger.info("task deleted id=%s", task_id)
+
+@app.get("/stats", tags=["tasks"])
+def task_stats(service: TaskService = Depends(get_service)):
+    return service.stats()

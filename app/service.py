@@ -80,3 +80,8 @@ class TaskService:
     def delete(self, task_id: int) -> None:
         self.get(task_id)
         del self._tasks[task_id]
+
+    def stats(self) -> dict:
+        total = len(self._tasks)
+        completed = sum(1 for task in self._tasks.values() if task.completed)
+        return {"total": total, "completed": completed, "pending": total - completed}
