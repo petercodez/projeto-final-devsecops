@@ -69,3 +69,13 @@ def test_delete_task_removes_it(client):
     client.post("/tasks", json={"title": "Apagar"})
     assert client.delete("/tasks/1").status_code == 204
     assert client.get("/tasks/1").status_code == 404
+
+def test_stats_counts_tasks(client):
+    client.post("/tasks", json={"title": "A"})
+    client.post("/tasks", json={"title": "B"})
+    client.patch("/tasks/1/complete")
+
+    response = client.get("/stats")
+
+    assert response.status_code == 200
+    assert response.json() == {"total": 2, "completed": 1, "pending": 1}
