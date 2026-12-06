@@ -4,8 +4,8 @@ API REST de gerenciamento de tarefas, desenvolvida em Python com FastAPI. O obje
  
 ## Integrantes
  
-- <Nome completo do integrante 1> – [@usuario-github-1](https://github.com/usuario-github-1)
-- <Nome completo do integrante 2> – [@usuario-github-2](https://github.com/usuario-github-2)
+- <Nome Pedro Lourenço> – [https://github.com/petercodez]
+- <Nome Gustavo Bonatto> – [https://github.com/GustavoBonatto]
  
 ## Funcionalidades
  
@@ -280,3 +280,10 @@ O arquivo `.env` não é versionado. O modelo `.env.example` documenta as variá
 - Reinício automático do contêiner (`restart: unless-stopped`).
  
 **Como identificar uma falha após a implantação:** com uma configuração inválida, por exemplo `LOG_LEVEL=INVALIDO`, a aplicação não inicia e o contêiner fica reiniciando. O comando `docker compose ps` mostra o estado *Restarting* e `docker compose logs api` mostra a mensagem de erro.
+
+| Evidência | Link |
+|---|---|
+| Execução bem-sucedida | <https://github.com/petercodez/projeto-final-devsecops/actions/runs/47568459667> |
+| Execução com falha | <https://github.com/petercodez/projeto-final-devsecops/actions/runs/47590316132> |
+| Execução após a correção | <https://github.com/petercodez/projeto-final-devsecops/actions/runs/47591708830> |
+| Pacote no GHCR | <https://github.com/petercodez?tab=packages> |
