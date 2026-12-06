@@ -25,7 +25,7 @@ class TaskService:
 
     @staticmethod
     def _validate_due_date(due_date: Optional[date]) -> None:
-        if due_date is not None and due_date > date.today():
+        if due_date is not None and due_date < date.today():
             raise InvalidDueDateError("due_date cannot be in the past")
 
     def create(self, data: TaskCreate) -> Task:
