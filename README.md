@@ -4,8 +4,8 @@ API REST de gerenciamento de tarefas, desenvolvida em Python com FastAPI. O obje
  
 ## Integrantes
  
-- <Nome Pedro Lourenço> – [https://github.com/petercodez]
-- <Nome Gustavo Bonatto> – [https://github.com/GustavoBonatto]
+- Nome Pedro Lourenço – [https://github.com/petercodez]
+- Gustavo Bonatto – [https://github.com/GustavoBonatto]
  
 ## Funcionalidades
  
